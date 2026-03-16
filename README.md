@@ -127,5 +127,4 @@ Contributions are welcome! If you'd like to improve this project, feel free to f
 
 ## Author
 
-Created by **Justus Haataja**.  
-Feel free to connect with me on [GitHub](https://github.com/JustusHaataja).
+Created by **Justus Haataja** with ❤️
